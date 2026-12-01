@@ -11,15 +11,13 @@ Generado desde `jira/import/barberia-kraft-jira-import-v3.csv` (34 filas) → `j
 - **externalId:** `EPIC-1..EPIC-4`, `HU-01..HU-15`, `CIERRE-01..CIERRE-10` (tareas con label `cierre`), `QA-01..QA-04` (tareas con label `qa`), `BUG-23502`. Sin duplicados.
 - **Custom fields:** `Story Points` y `Progreso %` solo cuando la fila trae valor (Epics sin custom fields).
 
-## Pasos del asistente (Data Center)
+## Pasos (v2)
 
-1. Entrar como administrador: **Administración → Sistema → Importar y exportar → Importación de sistemas externos**.
-2. Elegir formato **JSON** y pulsar **Subir archivo** / *Select file*.
-3. Seleccionar `jira/import/barberia-kraft-jira-dc.json` y **Subir**.
-4. Revisar el resumen del asistente (usuarios, proyecto, issues detectados). Conviene usar **"Validate"** si está disponible antes de importar.
-5. Pulsar **Begin Import** y esperar a que finalice el progreso.
-
-> El asistente es síncrono: la pantalla muestra el **progreso** y al terminar un **resumen de issues creados**.
+- **Importar v2 (34 issues, sin usuarios ni estado).** Administración → Sistema → Importar y exportar → Importación de sistemas externos → JSON → subir `jira/import/barberia-kraft-jira-dc-v2.json` → validar/importar. El v2 no incluye `users`, ni `status/assignee/reporter` en issues; Jira asigna estado inicial del workflow y deja issues sin asignado.
+- **Luego asignar en bloque por etiqueta:** JQL `project = BK AND labels = resp-fernando` → Bulk change → Assignee (repetir para `bvillegasa`, `fdquispeq`, `darmasmo`, `csalasa`, `jcarbajaloc`; usar el nombre de usuario real de Jira).
+- **Luego cambiar estado en bloque:** JQL `project = BK AND labels = estado-done` → Bulk change → Transition a `Closed` o `Resolved` (según workflow); `estado-todo` se deja en el estado inicial. `estado-en-progreso` → transition correspondiente si aplica.
+- **Luego asignar Sprint en el board.**
+- **Nota:** si prefieres que el importador cree usuarios, el esquema correcto es `{"name","fullname","email","active":true,"groups":[...]}`; pero puede enviar invitaciones y fallar si el username no coincide. No se incluye para evitar efectos secundarios.
 
 ## Advertencias clave
 
