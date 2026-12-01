@@ -80,8 +80,27 @@
 
 1. Verificar/crear proyecto con key `BK` (o ajustar columna `Project key` en CSV).
 2. Jira → **Project settings / System settings** → **External system import** → **CSV**.
-3. Subir `jira/import/barberia-kraft-jira.csv` (UTF-8 con BOM, separador coma, celdas entrecomilladas).
-4. Mapear campos: Summary, Issue Type, Description, Priority, Status, Assignee, Reporter, Labels, Sprint, Story Points, Component.
+3. Subir `jira/import/barberia-kraft-jira-import.csv` (UTF-8 con BOM, separador coma, cabecera sin comillas; 34 filas de datos y 13 columnas). Es la versión corregida: la cabecera sin comillas evita que Jira deje el campo **Summary** sin mapear.
+4. Mapear campos según la tabla de MAPEO OBLIGATORIO:
+
+| Campo Jira | Columna CSV |
+|---|---|
+| Resumen / Summary | `Summary` |
+| Tipo de incidencia / Issue Type | `Issue Type` |
+| Proyecto / Project | `Project key` |
+| Descripción / Description | `Description` |
+| Estado / Status | `Status` |
+| Prioridad / Priority | `Priority` |
+| Responsable / Assignee | `Assignee` |
+| Informador / Reporter | `Reporter` |
+| Etiquetas / Labels | `Labels` |
+| Sprint | `Sprint` |
+| Story Points | `Story Points` |
+| Componente / Component | `Component` |
+| Progreso % | `Progreso %` (custom field numérico; si no existe, crear o ignorar) |
+
+En la pantalla de mapeo, aunque el auto-detector marque Summary, confirma el dropdown; si aparece vacío, elige la columna Summary a mano y luego Next.
+
 5. **Progreso %**: mapear a un custom field numérico (crear antes “Progreso %”, tipo Number Field). En los 4 epics dejarse vacío (no suman puntos).
 6. Revisar mapeo de usuarios por nombre/email real en Jira; los 5 responsables deben quedar con su nombre completo.
 7. Confirmar importación y revisar backlog/board por Sprint.
