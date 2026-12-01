@@ -80,7 +80,7 @@
 
 1. Verificar/crear proyecto con key `BK` (o ajustar columna `Project key` en CSV).
 2. Jira → **Project settings / System settings** → **External system import** → **CSV**.
-3. Subir `jira/import/barberia-kraft-jira-import.csv` (UTF-8 con BOM, separador coma, cabecera sin comillas; 34 filas de datos y 13 columnas). Es la versión corregida: la cabecera sin comillas evita que Jira deje el campo **Summary** sin mapear.
+3. Subir `jira/import/barberia-kraft-jira-import-v2.csv` (UTF-8 con BOM, separador coma, cabecera sin comillas; 34 filas de datos y 13 columnas). Es la versión limpia: evita el error de **Summary** sin mapear y los errores de **Sprint/Assignee/Reporter**; Sprint y responsables se asignan después según la sección "Importación limpia (v2)". El archivo original `barberia-kraft-jira-import.csv` queda como referencia histórica.
 4. Mapear campos según la tabla de MAPEO OBLIGATORIO:
 
 | Campo Jira | Columna CSV |
@@ -104,6 +104,36 @@ En la pantalla de mapeo, aunque el auto-detector marque Summary, confirma el dro
 5. **Progreso %**: mapear a un custom field numérico (crear antes “Progreso %”, tipo Number Field). En los 4 epics dejarse vacío (no suman puntos).
 6. Revisar mapeo de usuarios por nombre/email real en Jira; los 5 responsables deben quedar con su nombre completo.
 7. Confirmar importación y revisar backlog/board por Sprint.
+
+## Importación limpia (v2)
+
+Archivo: `jira/import/barberia-kraft-jira-import-v2.csv` (34 filas, 13 columnas, UTF-8 con BOM y cabecera sin comillas). La importación original falló porque el campo **Sprint** solo acepta IDs numéricos (no `Sprint 1 | Iteración 1`) y **Assignee/Reporter** exigen email o username válidos (no nombres completos). Por eso en v2 `Sprint`, `Assignee` y `Reporter` se dejaron vacíos, y el responsable se conserva en `Labels` como sufijo `resp-*` para asignarlo después por bulk. El resto de columnas queda intacto.
+
+**Asignar sprints por JQL + bulk**
+
+1. Si aún no hay sprints: Backlog → **Create sprint** con los nombres del plan (`Sprint 1`, `Sprint 2`, `Sprint 3`, `Sprint 4`).
+2. Buscar `project = BK AND labels = "sprint-1"` → seleccionar todas → **Bulk change** → **Move to sprint** → elegir **Sprint 1** → confirmar.
+3. Repetir con `project = BK AND labels = "sprint-2"`, `"sprint-3"` y `"sprint-4"`, moviendo cada lote a su sprint correspondiente.
+
+**Asignar responsables por JQL + bulk**
+
+Buscar `project = BK AND labels = "resp-fernando"` → seleccionar todas → **Bulk change** → **Assign** → usuario Fernando → confirmar. Repetir para los 5 códigos:
+
+| Código | Nombre completo | Rol |
+|---|---|---|
+| `resp-bernabe` | Bernabé Villegas Arceles | Líder / Product Owner |
+| `resp-fernando` | Quispe Venegas, Fernando Daniel | Programador |
+| `resp-deyvi` | Armas Morante, Deyvi Smith | Programador |
+| `resp-cielo` | Salas Ampuero, Cielo Almendra | QA / Gestora de Calidad |
+| `resp-jhon` | Carbajal Ocmin, Jhon Antonio | QA / Tester |
+
+**Obtener el ID numérico de un sprint (si se quiere importar con `Sprint` ya puesto)**
+
+Abrir el sprint en el board y mirar la URL `.../sprint/<ID>`, o usar el menú **View sprint**; el número mostrado es el ID que acepta la columna `Sprint`.
+
+**Advertencia**
+
+Si el asistente muestra "0 proyectos", es normal: las incidencias se importaron al proyecto existente `BK`. Verificar en **Backlog** que aparezcan las 34 incidencias.
 
 ## Capturas sugeridas
 
