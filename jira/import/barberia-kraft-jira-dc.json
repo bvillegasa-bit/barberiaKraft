@@ -1,0 +1,1047 @@
+{
+  "users": [
+    {
+      "name": "bvillegasa",
+      "fullname": "Bernabé Alberto Villegas Arceles"
+    },
+    {
+      "name": "fdquispeq",
+      "fullname": "Fernando Daniel Quispe Venegas"
+    },
+    {
+      "name": "darmasmo",
+      "fullname": "Deyvi Smith Armas Morante"
+    },
+    {
+      "name": "csalasa",
+      "fullname": "Cielo Almendra Salas Ampuero"
+    },
+    {
+      "name": "jcarbajaloc",
+      "fullname": "Jhon Antonio Carbajal Ocmin"
+    }
+  ],
+  "projects": [
+    {
+      "name": "Barbería Kraft G6",
+      "key": "BK",
+      "type": "software",
+      "description": "Proyecto académico Barbería Kraft - Grupo 6 (UCV, Calidad de Software). Gestión de HU, tareas de cierre y QA de los 4 sprints.",
+      "components": [
+        "Frontend",
+        "Backend",
+        "QA",
+        "Documentación",
+        "Infra"
+      ],
+      "issues": [
+        {
+          "summary": "Sprint 1 - Entrega MVP de consulta, registro y sesión",
+          "description": "Epic del Sprint 1 para agrupar alcance y seguimiento. Avance calculado por Story Points.",
+          "issueType": "Epic",
+          "priority": "High",
+          "status": "To Do",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "sprint-1",
+            "g6",
+            "resp-bernabe"
+          ],
+          "externalId": "EPIC-1",
+          "components": [
+            "Documentación"
+          ],
+          "customFieldValues": []
+        },
+        {
+          "summary": "Sprint 2 - Gestión operativa de servicios, ocupación y clientes",
+          "description": "Epic del Sprint 2 para agrupar alcance y seguimiento. Avance calculado por Story Points.",
+          "issueType": "Epic",
+          "priority": "High",
+          "status": "To Do",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "sprint-2",
+            "g6",
+            "resp-bernabe"
+          ],
+          "externalId": "EPIC-2",
+          "components": [
+            "Documentación"
+          ],
+          "customFieldValues": []
+        },
+        {
+          "summary": "Sprint 3 - Promociones e historial de atención",
+          "description": "Epic del Sprint 3 para agrupar alcance y seguimiento. Avance calculado por Story Points.",
+          "issueType": "Epic",
+          "priority": "High",
+          "status": "To Do",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "sprint-3",
+            "g6",
+            "resp-bernabe"
+          ],
+          "externalId": "EPIC-3",
+          "components": [
+            "Documentación"
+          ],
+          "customFieldValues": []
+        },
+        {
+          "summary": "Sprint 4 - Cierre, hardening y entrega final",
+          "description": "Epic del Sprint 4 para agrupar alcance y seguimiento. Avance calculado por Story Points.",
+          "issueType": "Epic",
+          "priority": "High",
+          "status": "In Progress",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "sprint-4",
+            "g6",
+            "resp-bernabe"
+          ],
+          "externalId": "EPIC-4",
+          "components": [
+            "Documentación"
+          ],
+          "customFieldValues": []
+        },
+        {
+          "summary": "HU01 Consulta de servicios y precios",
+          "description": "Permite consultar servicios y precios vigentes del catálogo. Evidencia: pages/catalogo.html y tests de assets.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-01",
+            "sprint-1",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-01",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU02 Consulta de ocupación y espera",
+          "description": "Muestra ocupación y tiempo de espera estimado para clientes. Evidencia: ocupacion-logica.test.js.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-02",
+            "sprint-2",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-02",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU03 Registro de clientes",
+          "description": "Registra clientes con validaciones de datos obligatorios. Evidencia: clientes-logica.test.js y validacion.",
+          "issueType": "Story",
+          "priority": "High",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-03",
+            "sprint-1",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-03",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "5"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU04 Inicio de sesión por rol",
+          "description": "Autentica usuarios y dirige al panel según rol admin/barbero. Evidencia: sesion-logica.test.js y TDD HU04.",
+          "issueType": "Story",
+          "priority": "High",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-04",
+            "sprint-1",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-04",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "5"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU05 Cierre de sesión",
+          "description": "Cierra sesión y oculta acciones restringidas sin sesión activa. Evidencia: sesion-logica.test.js CP-15..CP-18.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-05",
+            "sprint-1",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-05",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU06 Promociones vigentes",
+          "description": "Muestra promociones activas y vigentes para el cliente. Evidencia: catálogo/promociones en frontend.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-06",
+            "sprint-3",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-06",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU07 Alta de servicio",
+          "description": "Permite registrar nuevos servicios con precio y datos válidos. Evidencia: panel admin servicios.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-07",
+            "sprint-1",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-07",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU08 Modificación de servicio",
+          "description": "Permite editar servicios existentes manteniendo consistencia de datos. Evidencia: panel admin servicios.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-08",
+            "sprint-2",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-08",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU09 Eliminación de servicio",
+          "description": "Permite eliminar servicios con confirmación y control. Evidencia: panel admin servicios.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-09",
+            "sprint-2",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-09",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU10 Alta de promoción",
+          "description": "Permite crear promociones con vigencia y condiciones. Evidencia: panel admin promociones.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-10",
+            "sprint-3",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "HU-10",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU11 Modificación de promoción",
+          "description": "Permite actualizar promociones existentes y su vigencia. Evidencia: panel admin promociones.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-11",
+            "sprint-3",
+            "g6",
+            "resp-deyvi"
+          ],
+          "externalId": "HU-11",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU12 Eliminación de promoción",
+          "description": "Permite eliminar promociones con validación de acción. Evidencia: panel admin promociones.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-12",
+            "sprint-3",
+            "g6",
+            "resp-deyvi"
+          ],
+          "externalId": "HU-12",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU13 Consulta de clientes registrados",
+          "description": "Lista clientes registrados para gestión administrativa. Evidencia: clientes-logica.test.js y panel admin.",
+          "issueType": "Story",
+          "priority": "High",
+          "status": "Done",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-13",
+            "sprint-2",
+            "g6",
+            "resp-deyvi"
+          ],
+          "externalId": "HU-13",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "5"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU14 Historial de atención",
+          "description": "Muestra historial de atenciones por cliente y fecha. Evidencia: historial-logica.test.js y admin-reservas-logica.test.js.",
+          "issueType": "Story",
+          "priority": "High",
+          "status": "Done",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-14",
+            "sprint-3",
+            "g6",
+            "resp-deyvi"
+          ],
+          "externalId": "HU-14",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "5"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "HU15 Actualización de nivel de ocupación",
+          "description": "Actualiza ocupación de sillas en tiempo real para barberos. Evidencia: ocupacion-logica.test.js y commit fadaccd.",
+          "issueType": "Story",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "hu-15",
+            "sprint-2",
+            "g6",
+            "resp-deyvi"
+          ],
+          "externalId": "HU-15",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Rediseño A1 landing y navegación",
+          "description": "Implementa rediseño A1 con sidebar admin adaptable y volver al panel. Evidencia: commit 0d79326 y UI-DESIGN.md.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-bernabe"
+          ],
+          "externalId": "CIERRE-01",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "5"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Reservas y ticket imprimible",
+          "description": "Agrega RPCs de cupo, reserva cliente, ticket imprimible y sección reservas. Evidencia: reserva-logica.test.js, ticket-logica.test.js, commit a1c3ac6.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "CIERRE-02",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Multimedia logo galería y videos",
+          "description": "Integra logo, hero video, galería lightbox y videos con autoplay controlado. Evidencia: assets-integridad.test.js, media-videos.test.js.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-deyvi"
+          ],
+          "externalId": "CIERRE-03",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Paleta WCAG y tokens visuales",
+          "description": "Aplica paleta derivada con tokens y contraste WCAG verificado. Evidencia: paleta-contraste.test.js y commit b6cae59.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-bernabe"
+          ],
+          "externalId": "CIERRE-04",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Feriados e historial CSV admin",
+          "description": "Implementa gestión de feriados e historial exportable CSV. Evidencia: admin-feriados-logica.test.js, historial-logica.test.js, commit 0a47c47.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "CIERRE-05",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Nombres sin números y limpieza UI",
+          "description": "Normaliza visualización de nombres sin números en UI. Evidencia: quitar-numeros.test.js y commit d6c53c0.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-deyvi"
+          ],
+          "externalId": "CIERRE-06",
+          "components": [
+            "Frontend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Fix 23502 ocupación de sillas",
+          "description": "Corrige error 23502 enviando barbero_nombre al ocupar/liberar silla. Evidencia: commit fadaccd y ocupacion-logica.test.js.",
+          "issueType": "Bug",
+          "priority": "High",
+          "status": "Done",
+          "assignee": "fdquispeq",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-fernando"
+          ],
+          "externalId": "BUG-23502",
+          "components": [
+            "Backend"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Métricas dinámicas e informe Word",
+          "description": "Actualiza métricas dinámicas y prepara informe Word de cierre. Evidencia: docs/METRICAS-COBERTURA-CP.md y commit 0a47c47.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "g6",
+            "resp-bernabe"
+          ],
+          "externalId": "CIERRE-07",
+          "components": [
+            "Documentación"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "5"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Completar secciones 3.3 y 3.4 del informe",
+          "description": "Pendiente consolidar secciones 3.3 y 3.4 en informe final. Criterio: documento Word con secciones completas y revisadas.",
+          "issueType": "Task",
+          "priority": "High",
+          "status": "To Do",
+          "assignee": "bvillegasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "pendiente",
+            "resp-bernabe"
+          ],
+          "externalId": "CIERRE-08",
+          "components": [
+            "Documentación"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "summary": "Seed de datos de demostración",
+          "description": "Pendiente cargar seed de datos para demo y validación funcional. Criterio: datos reproducibles en Supabase y verificados en UI.",
+          "issueType": "Task",
+          "priority": "High",
+          "status": "To Do",
+          "assignee": "darmasmo",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "pendiente",
+            "resp-deyvi"
+          ],
+          "externalId": "CIERRE-09",
+          "components": [
+            "Infra"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "summary": "Ejecución E2E formal de cierre",
+          "description": "Pendiente ejecutar suite E2E formal y registrar evidencia. Criterio: reporte de ejecución con casos, resultado y hallazgos.",
+          "issueType": "Task",
+          "priority": "High",
+          "status": "To Do",
+          "assignee": "csalasa",
+          "reporter": "bvillegasa",
+          "labels": [
+            "cierre",
+            "sprint-4",
+            "pendiente",
+            "resp-cielo"
+          ],
+          "externalId": "CIERRE-10",
+          "components": [
+            "QA"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "0"
+            }
+          ]
+        },
+        {
+          "summary": "Revisión QA y matriz ISO 25010 – Sprint 1",
+          "description": "Revisión QA del Sprint 1 y matriz ISO 25010 por HU. Evidencia: criterios de aceptación y matriz de calidad.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "jcarbajaloc",
+          "reporter": "bvillegasa",
+          "labels": [
+            "qa",
+            "sprint-1",
+            "g6",
+            "resp-jhon"
+          ],
+          "externalId": "QA-01",
+          "components": [
+            "QA"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Revisión QA y matriz ISO 25010 – Sprint 2",
+          "description": "Revisión QA del Sprint 2 y matriz ISO 25010 por HU. Evidencia: criterios de aceptación y matriz de calidad.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "jcarbajaloc",
+          "reporter": "bvillegasa",
+          "labels": [
+            "qa",
+            "sprint-2",
+            "g6",
+            "resp-jhon"
+          ],
+          "externalId": "QA-02",
+          "components": [
+            "QA"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Revisión QA y matriz ISO 25010 – Sprint 3",
+          "description": "Revisión QA del Sprint 3 y matriz ISO 25010 por HU. Evidencia: criterios de aceptación y matriz de calidad.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "Done",
+          "assignee": "jcarbajaloc",
+          "reporter": "bvillegasa",
+          "labels": [
+            "qa",
+            "sprint-3",
+            "g6",
+            "resp-jhon"
+          ],
+          "externalId": "QA-03",
+          "components": [
+            "QA"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "2"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "100"
+            }
+          ]
+        },
+        {
+          "summary": "Revisión QA y matriz ISO 25010 – Sprint 4",
+          "description": "Revisión QA final y matriz ISO 25010 de cierre. Criterio: matriz consolidada y revisión QA del Sprint 4.",
+          "issueType": "Task",
+          "priority": "Medium",
+          "status": "To Do",
+          "assignee": "jcarbajaloc",
+          "reporter": "bvillegasa",
+          "labels": [
+            "qa",
+            "sprint-4",
+            "g6",
+            "resp-jhon"
+          ],
+          "externalId": "QA-04",
+          "components": [
+            "QA"
+          ],
+          "customFieldValues": [
+            {
+              "fieldName": "Story Points",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "3"
+            },
+            {
+              "fieldName": "Progreso %",
+              "fieldType": "com.atlassian.jira.plugin.system.customfieldtypes:float",
+              "value": "0"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
